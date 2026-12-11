@@ -1,4 +1,4 @@
-![Building a Production Ready REST API in Go Course Repository](https://images.tutorialedge.net/thumbnails/production-ready-rest-api-in-go.png)
+![Building a Production Ready REST API in Go Course Repository](https://s3.eu-west-1.amazonaws.com/images.tutorialedge.net/thumbnails/production-ready-rest-api-in-go.png)
 
 # Building a Production Ready REST API in Go - Course Materials
 
